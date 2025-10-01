@@ -1,0 +1,48 @@
+print ("Bem vindo ao jogo de adivinhação!")
+
+jogador01 = input("Insira o nome do jogador 1: ")
+jogador02 = input("Insira o nome do jogador 2: ")
+jogador03 = input("Insira o nome do jogador 3: ")
+palpite01 = int(input(f"{jogador01}, escreva um número inteiro: "))
+print()
+print()
+print()
+print()
+print()
+print()
+print()
+print()
+print()
+print()
+print()
+print()
+palpite02 = int(input(f"{jogador02}, escreva um número inteiro: "))
+while palpite02 == palpite01:
+     print (f"{jogador02} este número já foi escolhido, escolha outro número!")
+     palpite02 = int(input(f"{jogador02}, escreva um número inteiro: "))
+palpite02 != palpite01
+print()
+print()
+print()
+print()
+print()
+print()
+print()
+print()
+print()
+print()
+print()
+print()
+palpite03 = int(input(f"{jogador03}, escreva se o número do {jogador01} é maior ou menor que o número do {jogador02}, utilizando 1-MAIOR e 2-MENOR:  "))
+while palpite03 != 1 and palpite03 != 2:
+    print ("São permitidos apenas 1 para MAIOR e 2 para MENOR")
+    palpite03 = int(input(f"{jogador03}, escreva novamente:  "))
+if palpite03 == 1 and (palpite01>palpite02):
+    print (f"{jogador03} disse que o número é MAIOR, logo, a resposta está correta!")
+elif palpite03 == 1 and (palpite01<palpite02):
+    print (f"{jogador03} disse que o número é MAIOR, logo, a resposta está incorreta!")
+elif palpite03 == 2 and (palpite01<palpite02):
+    print (f"{jogador03} disse que o número é MENOR, logo, a resposta está correta!")
+elif palpite03 == 2 and (palpite01>palpite02):
+    print (f"{jogador03} disse que o número é MENOR, logo, a resposta está incorreta!")
+print ("Fim de jogo!")
